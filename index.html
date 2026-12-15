@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CotiCoop · Cooperativa de Impresión 3D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lobster&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="logo.jpg" alt="CotiCoop">
+<nav><a href="#catalogo">Catálogo</a><a href="#nosotros">Quiénes somos</a><a href="#contacto">Contacto</a></nav>
+<button class="cartbtn" id="cb">🛒 Carrito (<span id="cn">0</span>)</button>
+</div></header>
+
+<div class="wrap hero">
+<img src="logo.jpg" alt="Logo de CotiCoop">
+<h1>Creamos, imprimimos, cooperamos</h1>
+<p>Juguetes didácticos y herramientas útiles impresos en 3D por estudiantes de Pinamar. Cada compra financia insumos y mejoras del taller escolar.</p>
+<a class="btn" href="#catalogo">Ver catálogo</a>
+</div>
+<div class="strip"><span>🖨️ 10 impresoras Bambu Lab A1 Mini</span><span>♻️ PLA, material biodegradable</span><span>🏫 Descuento institucional del 15 %</span><span>📍 Entrega local en Pinamar</span></div>
+
+<section id="catalogo"><div class="wrap">
+<h2>Línea “Aprender y Hacer”</h2>
+<div style="color:var(--mute);font-size:14px">Elegí tu precio y sumá productos al carrito. Esta es una tienda de muestra: no se realizan cobros.</div>
+<div class="bar">
+<div class="chips" id="chips"><button class="chip on" data-c="Todos">Todos</button><button class="chip" data-c="Didáctico">Didáctico</button><button class="chip" data-c="Taller">Taller</button><button class="chip" data-c="Souvenir">Souvenir</button></div>
+<div class="tog" id="tog"><button data-m="pub" class="on">Precio público</button><button data-m="inst">Escuelas y organismos −15 %</button></div>
+</div>
+<div class="grid" id="grid">
+<article class="card" data-id="1" data-cat="Didáctico" data-name="Dragón articulado" data-price="3500" data-img="p1.jpg">
+<div class="ph"><img src="p1.jpg" alt="Dragón articulado"><span class="tag">Temporada</span></div>
+<div class="b"><h3>Dragón articulado</h3><p>Juguete flexible que se imprime en una sola pieza y se mueve. Ideal para regalos y ludotecas.</p><div class="meta"><span>⚖️ 30 g</span><span>⏱️ 3 h de impresión</span><span>PLA</span></div>
+<div class="price">$3.500</div>
+
+<button class="btn" data-add="1">Agregar al carrito</button></div></article>
+<article class="card" data-id="2" data-cat="Didáctico" data-name="Set de encastre geométrico (12 piezas)" data-price="7500" data-img="p2.jpg">
+<div class="ph"><img src="p2.jpg" alt="Set de encastre geométrico (12 piezas)"></div>
+<div class="b"><h3>Set de encastre geométrico (12 piezas)</h3><p>Formas para clasificar y encastrar. Sirve en jardín y primeros grados.</p><div class="meta"><span>⚖️ 90 g</span><span>⏱️ 5 h de impresión</span><span>PLA</span></div>
+<div class="price">$7.500</div>
+
+<button class="btn" data-add="2">Agregar al carrito</button></div></article>
+<article class="card" data-id="3" data-cat="Didáctico" data-name="Kit de engranajes didácticos" data-price="6500" data-img="p3.jpg">
+<div class="ph"><img src="p3.jpg" alt="Kit de engranajes didácticos"></div>
+<div class="b"><h3>Kit de engranajes didácticos</h3><p>Engranajes para armar y entender la transmisión del movimiento. Muy útil en escuelas técnicas.</p><div class="meta"><span>⚖️ 70 g</span><span>⏱️ 4 h de impresión</span><span>PLA</span></div>
+<div class="price">$6.500</div>
+
+<button class="btn" data-add="3">Agregar al carrito</button></div></article>
+<article class="card" data-id="4" data-cat="Taller" data-name="Organizador apilable de tornillos y componentes" data-price="7500" data-img="p4.jpg">
+<div class="ph"><img src="p4.jpg" alt="Organizador apilable de tornillos y componentes"></div>
+<div class="b"><h3>Organizador apilable de tornillos y componentes</h3><p>Gavetas para tornillos, tuercas y piezas electrónicas. Para talleres y particulares.</p><div class="meta"><span>⚖️ 100 g</span><span>⏱️ 6 h de impresión</span><span>PLA</span></div>
+<div class="price">$7.500</div>
+
+<button class="btn" data-add="4">Agregar al carrito</button></div></article>
+<article class="card" data-id="5" data-cat="Taller" data-name="Soporte de pared para herramientas manuales" data-price="8000" data-img="p5.jpg">
+<div class="ph"><img src="p5.jpg" alt="Soporte de pared para herramientas manuales"></div>
+<div class="b"><h3>Soporte de pared para herramientas manuales</h3><p>Sostiene destornilladores, llaves y alicates. Ordena el taller.</p><div class="meta"><span>⚖️ 110 g</span><span>⏱️ 6 h de impresión</span><span>PLA</span></div>
+<div class="price">$8.000</div>
+
+<button class="btn" data-add="5">Agregar al carrito</button></div></article>
+<article class="card" data-id="6" data-cat="Souvenir" data-name="Llavero souvenir “Pinamar”" data-price="1200" data-img="p6.jpg">
+<div class="ph"><img src="p6.jpg" alt="Llavero souvenir “Pinamar”"><span class="tag">Temporada</span></div>
+<div class="b"><h3>Llavero souvenir “Pinamar”</h3><p>Llavero personalizable con nombre, logo o escudo. Producto de temporada.</p><div class="meta"><span>⚖️ 8 g</span><span>⏱️ 30 min de impresión</span><span>PLA</span></div>
+<div class="price">$1.200</div>
+<input type="text" id="nm6" maxlength="20" placeholder="Nombre para personalizar (opcional)">
+<button class="btn" data-add="6">Agregar al carrito</button></div></article>
+</div>
+</div></section>
+
+<section class="about" id="nosotros"><div class="wrap">
+<h2>Quiénes somos</h2>
+<p style="max-width:720px;color:var(--mute);margin:0">COTICOOP es una cooperativa escolar de la Escuela de Educación Secundaria Técnica N.º 1 de Pinamar. Hecho por estudiantes de Pinamar, con calidad técnica y sentido educativo.</p>
+<div class="cols">
+<div class="box"><h3>Cooperamos</h3><p>Cada integrante tiene un voto y las decisiones se toman en asamblea. Los excedentes se reinvierten en la cooperativa y en la escuela.</p></div>
+<div class="box"><h3>Aprendemos</h3><p>Diseño 3D, operación y mantenimiento de impresoras, compras, ventas y administración: todo lo hacemos nosotros.</p></div>
+<div class="box"><h3>Personalizamos</h3><p>Llaveros con tu nombre y pedidos grandes con el nombre o el escudo de tu institución.</p></div>
+</div>
+<div class="team" id="team"></div>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+<h2>Pedidos institucionales</h2>
+<p style="max-width:720px;color:var(--mute)">¿Sos una escuela, biblioteca, ludoteca u organismo público de Pinamar o la región? Armamos presupuesto formal, pedido por cantidad y convenios de provisión. Escribinos por Instagram o WhatsApp Business y coordinamos la visita.</p>
+</div></section>
+
+<footer><b>CotiCoop</b><br>Escuela de Educación Secundaria Técnica N.º 1 de Pinamar · Emprendedorismo, 7.º año IPP<br>Creamos, imprimimos, cooperamos.</footer>
+
+<div id="ov"></div>
+<aside id="dr" aria-label="Carrito">
+<div class="hd"><b>Tu carrito</b><button class="x" id="cx" aria-label="Cerrar">×</button></div>
+<div id="items"></div>
+<div id="ft"></div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
